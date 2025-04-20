@@ -1,0 +1,1108 @@
+/* تنظیمات سراسری */
+
+body {
+
+    font-family: 'Vazirmatn', sans-serif;
+
+    margin: 0;
+
+    padding: 0;
+
+    background-color: #f8f9fa;
+
+    color: #343a40;
+
+    direction: rtl;
+
+    line-height: 1.7;
+
+}
+
+
+.container {
+
+    width: 85%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 40px 0;
+
+}
+
+
+/* هدر */
+
+header {
+
+    background-color: #fff;
+
+    padding: 10px 0;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+}
+
+
+header .container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+    
+    padding: 0px !important;
+
+}
+
+
+header .logo img {
+
+    height: 60px;
+
+}
+
+
+/* منوی دسکتاپ */
+
+.desktop-nav ul {
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+    display: flex;
+
+}
+
+
+.desktop-nav ul li {
+
+    margin-right: 30px;
+
+}
+
+
+.desktop-nav ul li:last-child {
+
+    margin-right: 0;
+
+}
+
+
+.desktop-nav ul li a {
+
+    text-decoration: none;
+
+    color: #343a40;
+
+    font-size: 16px;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.desktop-nav ul li a:hover {
+
+    color: #007bff;
+
+}
+
+
+/* منوی موبایل (همبرگری) - به طور پیش فرض مخفی است */
+
+.mobile-nav {
+
+    display: none;
+
+}
+
+
+#menu-toggle {
+
+    display: none;
+
+}
+
+
+.hamburger-icon {
+
+    display: none;
+
+    font-size: 1.5em;
+
+    cursor: pointer;
+
+    padding: 10px;
+
+    user-select: none;
+
+}
+
+
+.mobile-nav ul {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+    width: 100%;
+
+    text-align: center;
+
+}
+
+
+.mobile-nav ul li {
+
+    margin: 10px 0;
+
+}
+
+
+.mobile-nav ul li a {
+
+    display: block;
+
+    padding: 10px 0;
+
+    text-decoration: none;
+
+    color: #343a40;
+
+    font-size: 16px;
+
+    transition: color 0.3s ease;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+
+.mobile-nav ul li a:hover {
+
+    color: #007bff;
+
+}
+
+
+.mobile-nav ul li:last-child a {
+
+    border-bottom: none;
+
+}
+
+
+/* بخش قهرمان (Hero Section) */
+
+.hero-section {
+
+    background: linear-gradient(135deg, #e6f7ff 0%, #ccedff 100%);
+
+    padding: 100px 0;
+
+    text-align: center;
+
+}
+
+
+.hero-section .container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 50px;
+
+}
+
+
+.hero-content {
+
+    flex: 1;
+
+    text-align: right;
+
+}
+
+
+.hero-content h1 {
+
+    font-size: 3.5em;
+
+    color: #007bff;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-content .lead {
+
+    font-size: 1.2em;
+
+    color: #6c757d;
+
+    margin-bottom: 30px;
+
+}
+
+
+.hero-image {
+
+    flex: 1;
+
+}
+
+
+.hero-image img {
+
+    max-width: 100%;
+
+    height: auto;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+
+/* دکمه ها */
+
+.button {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 1em;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+}
+
+
+.button.primary {
+
+    background-color: #007bff;
+
+    color: white;
+
+}
+
+
+.button.primary:hover {
+
+    background-color: #0056b3;
+
+}
+
+
+.button.secondary {
+
+    background-color: transparent;
+
+    color: #007bff;
+
+    border: 1px solid #007bff;
+
+}
+
+
+.button.secondary:hover {
+
+    background-color: #007bff;
+
+    color: white;
+
+}
+
+
+/* بخش های اصلی */
+
+.section {
+
+    padding: 80px 0;
+
+}
+
+
+.section h2 {
+
+    font-size: 2.5em;
+
+    color: #343a40;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+
+.section .lead {
+
+    font-size: 1.1em;
+
+    color: #6c757d;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+.section.bg-light {
+
+    background-color: #f8f9fa;
+
+}
+
+
+/* بخش ویژگی ها */
+
+.features {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+}
+
+
+.feature-item {
+
+    background-color: #fff;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    text-align: center;
+
+}
+
+
+.feature-item i {
+
+    font-size: 2em;
+
+    color: #007bff;
+
+    margin-bottom: 20px;
+
+}
+
+
+.feature-item h3 {
+
+    font-size: 1.5em;
+
+    color: #343a40;
+
+    margin-bottom: 15px;
+
+}
+
+
+.feature-item p {
+
+    color: #6c757d;
+
+}
+
+
+/* بخش انجمن */
+
+.community-highlights {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+}
+
+
+.highlight-card {
+
+    background-color: #fff;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.highlight-card h3 {
+
+    font-size: 1.8em;
+
+    color: #343a40;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+}
+
+
+.members-list, .ideas-list, .projects-list {
+
+    margin-top: 20px;
+
+}
+
+
+.member-profile {
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+
+.member-profile:last-child {
+
+    border-bottom: none;
+
+}
+
+
+.member-profile img {
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    margin-left: 15px;
+
+    object-fit: cover;
+
+}
+
+
+.member-profile h4 {
+
+    font-size: 1em;
+
+    color: #343a40;
+
+    margin-bottom: 5px;
+
+}
+
+
+.member-profile p {
+
+    color: #6c757d;
+
+    font-size: 0.9em;
+
+}
+
+
+.idea-item, .project-item {
+
+    margin-bottom: 15px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+
+.idea-item:last-child, .project-item:last-child {
+
+    border-bottom: none;
+
+}
+
+
+.idea-item h4, .project-item h4 {
+
+    font-size: 1.1em;
+
+    color: #343a40;
+
+    margin-bottom: 5px;
+
+}
+
+
+.idea-item p, .project-item p {
+
+    color: #6c757d;
+
+    font-size: 0.9em;
+
+}
+
+
+.call-to-action {
+
+    text-align: center;
+
+    margin-top: 50px;
+
+}
+
+
+.call-to-action p {
+
+    font-size: 1.2em;
+
+    color: #6c757d;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* بخش پروژه ها */
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+}
+
+
+.project-card {
+
+    background-color: #fff;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+
+}
+
+
+.project-card img {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+}
+
+
+.project-card-content {
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+
+.project-card h3 {
+
+    font-size: 1.3em;
+
+    color: #343a40;
+
+    margin-bottom: 10px;
+
+}
+
+
+.project-card p {
+
+    color: #6c757d;
+
+    font-size: 0.9em;
+
+    margin-bottom: 15px;
+
+}
+
+
+.view-all {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+}
+
+
+/* بخش منابع یادگیری */
+
+.learning-resources {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+}
+
+
+.resource-item {
+
+    background-color: #fff;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.resource-item i {
+
+    font-size: 2em;
+
+    color: #007bff;
+
+    margin-bottom: 20px;
+
+}
+
+
+.resource-item h3 {
+
+    font-size: 1.5em;
+
+    color: #343a40;
+
+    margin-bottom: 15px;
+
+}
+
+
+.resource-item ul {
+
+    list-style: none;
+
+    padding: 0;
+
+}
+
+
+.resource-item ul li {
+
+    margin-bottom: 10px;
+
+}
+
+
+.resource-item ul li a {
+
+    text-decoration: none;
+
+    color: #007bff;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.resource-item ul li a:hover {
+
+    color: #0056b3;
+
+}
+
+
+/* بخش تماس با ما */
+
+.contact-form {
+
+    margin-top: 30px;
+
+    background-color: #fff;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    max-width: 600px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+
+.form-group {
+
+    margin-bottom: 20px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    font-size: 1em;
+
+    color: #343a40;
+
+    margin-bottom: 5px;
+
+}
+
+
+.form-group input[type="text"],
+
+.form-group input[type="email"],
+
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #ced4da;
+
+    border-radius: 4px;
+
+    font-size: 1em;
+
+}
+
+
+.form-group textarea {
+
+    resize: vertical;
+
+}
+
+
+/* فوتر */
+
+footer {
+
+    background-color: #343a40;
+
+    color: #fff;
+
+    padding: 30px 0;
+
+    text-align: center;
+
+}
+
+
+footer .container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+footer p {
+
+    font-size: 0.9em;
+
+}
+
+
+.social-links a {
+
+    color: #fff;
+
+    font-size: 1.2em;
+
+    margin-left: 15px;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.social-links a:hover {
+
+    color: #007bff;
+
+}
+
+
+/* واکنش گرایی (Responsive Design) */
+
+@media (max-width: 768px) {
+
+    header .container {
+
+        flex-direction: column;
+
+        align-items: flex-start; /* لوگو به سمت راست بچسبد */
+
+    }
+
+
+    header .logo {
+
+        margin-bottom: 10px;
+
+    }
+
+
+    /* مخفی کردن منوی دسکتاپ در حالت موبایل */
+
+    .desktop-nav {
+
+        display: none;
+
+    }
+
+
+    /* نمایش منوی موبایل */
+
+    .mobile-nav {
+
+        display: block;
+
+        width: 100%;
+
+        position: relative; /* برای قرار دادن آیکون همبرگر */
+
+    }
+
+
+    #menu-toggle {
+
+        display: none; /* مخفی کردن چک باکس */
+
+    }
+
+
+    .hamburger-icon {
+
+        display: block;
+
+        position: absolute;
+
+        top: 0;
+
+        left: 0; /* برای راست به چپ */
+
+        font-size: 1.5em;
+
+        cursor: pointer;
+
+        padding: 10px;
+
+        user-select: none; /* جلوگیری از انتخاب متن */
+
+    }
+
+
+    .mobile-nav ul {
+
+        display: none; /* مخفی کردن منو به طور پیش فرض */
+
+        flex-direction: column;
+
+        align-items: center;
+
+        width: 100%;
+
+        padding: 60px 0 20px; /* کمی فضا برای آیکون همبرگر */
+
+        margin: 0;
+
+        background-color: #fff; /* پس زمینه منو */
+
+        position: absolute;
+
+        top: 100%; /* قرار گرفتن زیر هدر */
+
+        left: 0;
+
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+        z-index: 10; /* اطمینان از نمایش روی محتوای دیگر */
+
+    }
+
+
+    #menu-toggle:checked + .hamburger-icon + ul {
+
+        display: flex; /* نمایش منو وقتی چک باکس فعال است */
+
+    }
+
+
+    .mobile-nav ul li {
+
+        margin: 10px 0;
+
+        width: 100%;
+
+    }
+
+
+    .mobile-nav ul li a {
+
+        display: block;
+
+        padding: 10px 0;
+
+        text-decoration: none;
+
+        color: #343a40;
+
+        font-size: 16px;
+
+        transition: color 0.3s ease;
+
+        border-bottom: 1px solid #eee;
+
+    }
+
+
+    .mobile-nav ul li a:hover {
+
+        color: #007bff;
+
+    }
+
+
+    .mobile-nav ul li:last-child a {
+
+        border-bottom: none;
+
+    }
+
+
+    .hero-section .container {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .hero-content {
+
+        text-align: center;
+
+        margin-bottom: 30px;
+
+    }
+
+
+    .hero-image {
+
+        order: -1;
+
+    }
+
+
+    .features {
+
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+    }
+
+
+    .community-highlights {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .project-grid {
+
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    }
+
+
+    .learning-resources {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    footer .container {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    footer .social-links {
+
+        margin-top: 15px;
+
+    }
+
+} 
